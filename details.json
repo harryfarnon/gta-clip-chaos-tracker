@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01 11:57:52 GMT (Europe/London)",
+  "updated_at": "2026-12-02 11:54:36 GMT (Europe/London)",
   "next_update": "18:00 Europe/London",
   "note": "Public view counts via yt-dlp. Submission flags come from posted-today.json / POSTED.md. Null views mean the fetch failed; previous values are kept when present.",
   "pipeline_health": {
@@ -8,11 +8,11 @@
     "claude_backoff_until": "2026-12-01T09:00:00+00:00",
     "last_autorun": "2026-11-30 11:48:50 Europe/London  autorun done in 26s  scored=0 judged=1 live=1",
     "notes": [
-      "PC is connected (Harrys-PC) as of this 30 Nov 12:00 Europe/London run. Watcher is running. dasgasd3m was live on Kick (\"missed us\") and being recorded at the 11:53:53 snapshot. Disk free 1534.0 GB. last_autorun 2026-11-30 11:48:50 Europe/London (scored=0 judged=1 live=1).",
-      "The public Pages live tracker is still stuck at 2026-11-20 17:58 Europe/London, even though the PC has rebuilt live.json and tracker.html every 5 minutes (latest local commit f370e5f, \"Live tracker 2026-11-30 11:58:50 GMT (Europe/London)\"). E:\\GTAClipChaos\\tools\\tracker-pages is 2118 commits ahead of its stale origin/main (PC origin/main still b8f086d, 20 Nov 17:58). GitHub origin/main already has later Daily details commits from the box, so after a fetch a straight git push from the PC would not be a fast-forward. This run did not touch the live publisher or force-push those commits.",
-      "Judging is still paused: judge_engine=paused. Claude backoff until 2026-12-01 09:00 Europe/London (it was due to lift at 2026-11-30 09:00, but the 11:53 snapshot shows it has been extended by a day). Snapshot counts: 1809 unjudged windows (was 984 at the 29 Nov 18:00 run; score_windows_total is 1391, was 1313), 68 ready to post, 5 held by the visual gate. The unjudged rise is from new windows while the judge engine remains paused.",
-      "CopyFromBox/CopyToBox have previously refused E:\\ as outside the allowed local-exec root; nothing was written to C:. This run copies details.json to E:\\GTAClipChaos\\gallery\\details.json with a PC shell after the Pages push.",
-      "No new posts since the 27 Nov 15:00 batch. post-2026-11-29/POSTED.md records that the 15:00, 18:00 and 21:00 runs all posted nothing (queue exhausted: remaining ready rows are held, already posted, a garbled/unverified Boeshi overlay, or KreekCraft campaign out of budget). There is no post-2026-11-28 or post-2026-11-30 folder. The PC queue posted-today.json is still dated 20 Nov 18:02 and only has the first 20 Nov batch, so live.json posted_today is stale. ready-to-post.jsonl was last written 27 Nov 15:10. Autorun never uploads, posts, or submits. View counts are from yt-dlp. youtube_views remains null for YourRAGE cop-car-flip (zVlg8o_CcGY): the Short is age-restricted and yt-dlp needs cookies; it was left blank rather than guessed. tiktok_views is null for the two YouTube-only motion Shorts and the 26 Nov Kai Cenat clip (no TikTok URL)."
+      "PC was offline (Harrys-PC not connected) as of this 2 Dec 12:00 Europe/London run. Pipeline health is from the last live.json available on the box.",
+      "The public Pages live tracker is still stuck at 2026-11-20 17:58 Europe/London, even though the PC has rebuilt live.json and tracker.html every 5 minutes (latest local commit unknown). E:\\\\GTAClipChaos\\\\tools\\\\tracker-pages is unknown commits ahead of its stale origin/main (PC origin/main still b8f086d, 20 Nov 17:58). GitHub origin/main already has later Daily details commits from the box, so after a fetch a straight git push from the PC would not be a fast-forward. This run did not touch the live publisher or force-push those commits.",
+      "Judging is still paused: judge_engine=paused. Claude backoff until 2026-12-01T09:00:00+00:00. Snapshot counts: 1809 unjudged windows, score_windows_total is 1391, 68 ready to post, 5 held by the visual gate.",
+      "CopyFromBox/CopyToBox have previously refused E:\\\\ as outside the allowed local-exec root; nothing was written to C:. This run copies details.json to E:\\\\GTAClipChaos\\\\gallery\\\\details.json with a PC shell after the Pages push.",
+      "No new posts since the 27 Nov 15:00 batch. The PC queue posted-today.json is still dated 20 Nov 18:02 and only has the first 20 Nov batch, so live.json posted_today is stale. ready-to-post.jsonl was last written 27 Nov 15:10. Autorun never uploads, posts, or submits. View counts are from yt-dlp. youtube_views remains null when a Short is age-restricted and yt-dlp needs cookies; those are left blank rather than guessed. tiktok_views is null when there is no TikTok URL."
     ]
   },
   "clips": [
