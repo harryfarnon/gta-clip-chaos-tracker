@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-13 11:48:47 GMT (Europe/London)",
+  "updated_at": "2026-12-13 11:49:48 GMT (Europe/London)",
   "next_update": "18:00 Europe/London",
   "note": "Public view counts via yt-dlp. Submission flags come from posted-today.json / POSTED.md. Null views mean the fetch failed; previous values are kept when present.",
   "pipeline_health": {
@@ -8,11 +8,11 @@
     "claude_backoff_until": "2026-12-01T09:00:00+00:00",
     "last_autorun": "2026-11-30 11:48:50 Europe/London  autorun done in 26s  scored=0 judged=1 live=1",
     "notes": [
-      "PC was offline (Harrys-PC not connected) as of this 13 Dec 12:00 Europe/London run. Pipeline health is from the last live.json available on the box.",
+      "PC was offline (Harrys-PC not connected) as of this 12 Dec 12:00 Europe/London run. Pipeline health is from the last live.json available on the box.",
       "The public Pages live tracker is still stuck at 2026-11-20 17:58 Europe/London, even though the PC has rebuilt live.json and tracker.html every 5 minutes (latest local commit unknown). E:\\\\GTAClipChaos\\\\tools\\\\tracker-pages is unknown commits ahead of its stale origin/main (PC origin/main still b8f086d, 20 Nov 17:58). GitHub origin/main already has later Daily details commits from the box, so after a fetch a straight git push from the PC would not be a fast-forward. This run did not touch the live publisher or force-push those commits.",
       "Judging is still paused: judge_engine=paused. Claude backoff until 2026-12-01T09:00:00+00:00. Snapshot counts: 1809 unjudged windows, score_windows_total is 1391, 68 ready to post, 5 held by the visual gate.",
       "CopyFromBox/CopyToBox have previously refused E:\\\\ as outside the allowed local-exec root; nothing was written to C:. This run copies details.json to E:\\\\GTAClipChaos\\\\gallery\\\\details.json with a PC shell after the Pages push.",
-      "post-2026-12-13/POSTED.md: # POSTED - 13 Dec 2026 ## Staged (09:00 run) Box run ~08:53-09:20 GMT. 3 clips staged, NOT POSTED: nothing uploaded, no browser used, Harry's PC not touched. Today's posted count: 0. All from Foltyn \"Robbing MILLIONAIRE MANSIONS In GTA 6..\" (Sz1Dx4h2ldg, already in work-2026-12-12/fol4). Same stacked 9:16 layout (Foltyn cam crop [28,28,410,292] -> 1080x768 top panel, game 1080x1152 below, burned A post-2026-12-12/POSTED.md: # POSTED - 12 Dec 2026 ## Staged (09:00 run) Box run ~08:55-09:18 GMT. 3 clips staged (NOT posted, nothing uploaded, no browser used). Today's posted count: 0. All from Foltyn \"24 HOURS In GTA 6 As A Normal Person..\" (nyS2TZe22a0; earlier listed as \"I Tried Living A Normal Life In GTA 6..\"), already downloaded at work-2026-12-11/fol3/nyS2TZe22a0.mp4. Same stacked 9:16 layout as 11 Dec (Foltyn cam  The PC queue posted-today.json is still dated 20 Nov 18:02 and only has the first 20 Nov batch, so live.json posted_today is stale. ready-to-post.jsonl was last written 27 Nov 15:10. Autorun never uploads, posts, or submits. View counts are from yt-dlp. youtube_views remains null when a Short is age-restricted and yt-dlp needs cookies; those are left blank rather than guessed. tiktok_views is null when there is no TikTok URL."
+      "post-2026-12-12/POSTED.md: # POSTED - 12 Dec 2026 ## Staged (09:00 run) Box run ~08:55-09:18 GMT. 3 clips staged (NOT posted, nothing uploaded, no browser used). Today's posted count: 0. All from Foltyn \"24 HOURS In GTA 6 As A Normal Person..\" (nyS2TZe22a0; earlier listed as \"I Tried Living A Normal Life In GTA 6..\"), already downloaded at work-2026-12-11/fol3/nyS2TZe22a0.mp4. Same stacked 9:16 layout as 11 Dec (Foltyn cam  post-2026-12-11/POSTED.md: # POSTED - 11 Dec 2026 ## Staged (09:00 run) Box run ~08:49-09:15 GMT. 0 clips staged, nothing posted. Today's posted count: 0. - YourRAGE: NEW VOD 2955246137 (11 Dec, 25588s, \"Game Awards + Twitter reacts + GTA story mode later\"). Chapters: Game Awards 66-12320s, Just Chatting 12320-17129s, GTA 6 17129-25588s (same layout: cam crop [1556,812,364,266]). Audio 17091-25600 in work-2026-12-11/aud_295 The PC queue posted-today.json is still dated 20 Nov 18:02 and only has the first 20 Nov batch, so live.json posted_today is stale. ready-to-post.jsonl was last written 27 Nov 15:10. Autorun never uploads, posts, or submits. View counts are from yt-dlp. youtube_views remains null when a Short is age-restricted and yt-dlp needs cookies; those are left blank rather than guessed. tiktok_views is null when there is no TikTok URL."
     ]
   },
   "clips": [
@@ -34,7 +34,7 @@
       "youtube_url": "https://youtube.com/shorts/FgG3-FuIfXc",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7710231011954576662",
       "youtube_views": 2,
-      "tiktok_views": 231,
+      "tiktok_views": 232,
       "yt_submitted": true,
       "tt_submitted": true
     },
@@ -67,7 +67,7 @@
       "youtube_url": "https://youtube.com/shorts/DmjsrwyrhOY",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7710233448803208470",
       "youtube_views": 5,
-      "tiktok_views": 126,
+      "tiktok_views": 133,
       "yt_submitted": true,
       "tt_submitted": true
     },
@@ -78,7 +78,7 @@
       "youtube_url": "https://youtube.com/shorts/NwfR1AOv9oY",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7710233885702982934",
       "youtube_views": 68,
-      "tiktok_views": 34,
+      "tiktok_views": 35,
       "yt_submitted": true,
       "tt_submitted": true
     },
@@ -166,7 +166,7 @@
       "youtube_url": "https://youtube.com/shorts/W3-tro8_dn4",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7710553664120687894",
       "youtube_views": 1,
-      "tiktok_views": 76,
+      "tiktok_views": 79,
       "yt_submitted": true,
       "tt_submitted": true
     },
@@ -276,7 +276,7 @@
       "youtube_url": "https://youtube.com/shorts/2N9_bmBCp5k",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7712773005528583446",
       "youtube_views": 270,
-      "tiktok_views": 221,
+      "tiktok_views": 222,
       "yt_submitted": true,
       "tt_submitted": true
     },
@@ -364,7 +364,7 @@
       "youtube_url": "https://youtube.com/shorts/KXRceYogtyA",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7712868549571726614",
       "youtube_views": 9,
-      "tiktok_views": 35,
+      "tiktok_views": 36,
       "yt_submitted": false,
       "tt_submitted": false
     }
