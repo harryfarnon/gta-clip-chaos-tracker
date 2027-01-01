@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 11:53:08 GMT (Europe/London)",
+  "updated_at": "2027-01-01 17:57:19 GMT (Europe/London)",
   "next_update": "18:00 Europe/London",
   "note": "Public view counts from yt-dlp or public video pages. If a fetch fails, the last recorded value is kept; otherwise the count is null.",
   "pipeline_health": {
@@ -8,9 +8,9 @@
     "claude_backoff_until": null,
     "last_autorun": "2026-12-14 17:44:37 Europe/London  autorun done in 73s  scored=0 judged=30 live=0",
     "notes": [
-      "PC was offline (Harrys-PC not connected) as of 2027-01-01 11:53:08 GMT (Europe/London). Pipeline health is from the last available snapshot: 2026-12-14 17:49:35 GMT (Europe/London).",
+      "PC was offline (Harrys-PC not connected) as of 2027-01-01 17:57:19 GMT (Europe/London). Pipeline health is from the last available snapshot: 2026-12-14 17:49:35 GMT (Europe/London).",
       "Public live tracker snapshot on the Pages checkout: 2026-11-20 17:58:39 GMT (Europe/London).",
-      "2027-01-01: 1 clips posted.",
+      "2027-01-01: 3 clips posted.",
       "2026-12-31: 4 clips posted."
     ]
   },
@@ -22,7 +22,31 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725760877886065942",
       "youtube_views": null,
-      "tiktok_views": 208,
+      "tiktok_views": 220,
+      "yt_submitted": false,
+      "tt_submitted": true,
+      "posted_date": "2027-01-01"
+    },
+    {
+      "title": "WHAT HAPPENS WHEN HE SITS BESIDE THEM?",
+      "streamer": "Caylus",
+      "campaign": "caylus-gta6",
+      "youtube_url": "",
+      "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725808571887144214",
+      "youtube_views": null,
+      "tiktok_views": 230,
+      "yt_submitted": false,
+      "tt_submitted": true,
+      "posted_date": "2027-01-01"
+    },
+    {
+      "title": "WOULD YOU JUMP INTO THIS WATER?",
+      "streamer": "Caylus",
+      "campaign": "caylus-gta6",
+      "youtube_url": "",
+      "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725858006822292758",
+      "youtube_views": null,
+      "tiktok_views": 149,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2027-01-01"
@@ -70,7 +94,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725528573603286294",
       "youtube_views": null,
-      "tiktok_views": 224,
+      "tiktok_views": 225,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-31"
@@ -94,7 +118,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725066975688346902",
       "youtube_views": null,
-      "tiktok_views": 262,
+      "tiktok_views": 263,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-30"
@@ -370,7 +394,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7723679390113991958",
       "youtube_views": null,
-      "tiktok_views": 17,
+      "tiktok_views": 18,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-26"
@@ -1078,7 +1102,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7721864304848342294",
       "youtube_views": null,
-      "tiktok_views": 21,
+      "tiktok_views": 22,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-21"
@@ -2014,7 +2038,7 @@
       "youtube_url": "https://youtube.com/shorts/pl7gN5T-s10",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7717372129297288470",
       "youtube_views": 1,
-      "tiktok_views": 131,
+      "tiktok_views": 132,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-09"
@@ -2086,7 +2110,7 @@
       "youtube_url": "https://youtube.com/shorts/mfNakiA_fOE",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7716539945262959875",
       "youtube_views": 1,
-      "tiktok_views": 1101,
+      "tiktok_views": 1103,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-07"
@@ -2122,7 +2146,7 @@
       "youtube_url": "https://youtube.com/shorts/VLtYjw1Cb-A",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7716580674018233622",
       "youtube_views": 2,
-      "tiktok_views": 1085,
+      "tiktok_views": 1087,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-07"
