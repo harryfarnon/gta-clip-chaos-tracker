@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01 17:57:19 GMT (Europe/London)",
+  "updated_at": "2027-01-02 11:47:53 GMT (Europe/London)",
   "next_update": "18:00 Europe/London",
   "note": "Public view counts from yt-dlp or public video pages. If a fetch fails, the last recorded value is kept; otherwise the count is null.",
   "pipeline_health": {
@@ -8,15 +8,15 @@
     "claude_backoff_until": null,
     "last_autorun": "2026-12-14 17:44:37 Europe/London  autorun done in 73s  scored=0 judged=30 live=0",
     "notes": [
-      "PC was offline (Harrys-PC not connected) as of 2027-01-01 17:57:19 GMT (Europe/London). Pipeline health is from the last available snapshot: 2026-12-14 17:49:35 GMT (Europe/London).",
+      "PC was offline (Harrys-PC not connected) as of 2027-01-02 11:47:53 GMT (Europe/London). Pipeline health is from the last available snapshot: 2026-12-14 17:49:35 GMT (Europe/London).",
       "Public live tracker snapshot on the Pages checkout: 2026-11-20 17:58:39 GMT (Europe/London).",
-      "2027-01-01: 3 clips posted.",
-      "2026-12-31: 4 clips posted."
+      "2027-01-02: 0 clips posted.",
+      "2027-01-01: 3 clips posted."
     ]
   },
   "clips": [
     {
-      "title": "CAN HIS SMOKING CAR ESCAPE THE COPS?",
+      "title": "Caylus escapes the cops in a smoking car in GTA 6",
       "streamer": "Caylus",
       "campaign": "caylus-gta6",
       "youtube_url": "",
@@ -28,25 +28,25 @@
       "posted_date": "2027-01-01"
     },
     {
-      "title": "WHAT HAPPENS WHEN HE SITS BESIDE THEM?",
+      "title": "Caylus is slapped by an NPC on a bench in GTA 6",
       "streamer": "Caylus",
       "campaign": "caylus-gta6",
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725808571887144214",
       "youtube_views": null,
-      "tiktok_views": 230,
+      "tiktok_views": 231,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2027-01-01"
     },
     {
-      "title": "WOULD YOU JUMP INTO THIS WATER?",
+      "title": "Caylus is attacked by a shark underwater in GTA 6",
       "streamer": "Caylus",
       "campaign": "caylus-gta6",
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7725858006822292758",
       "youtube_views": null,
-      "tiktok_views": 149,
+      "tiktok_views": 238,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2027-01-01"
@@ -442,7 +442,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7723169686841560342",
       "youtube_views": null,
-      "tiktok_views": 292,
+      "tiktok_views": 302,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-25"
@@ -646,7 +646,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7722936608541936918",
       "youtube_views": null,
-      "tiktok_views": 4,
+      "tiktok_views": 5,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-24"
@@ -1210,7 +1210,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7721494731443735830",
       "youtube_views": null,
-      "tiktok_views": 91,
+      "tiktok_views": 92,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-20"
@@ -1414,7 +1414,7 @@
       "youtube_url": "",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7720615509393280278",
       "youtube_views": null,
-      "tiktok_views": 275,
+      "tiktok_views": 276,
       "yt_submitted": false,
       "tt_submitted": true,
       "posted_date": "2026-12-18"
@@ -2002,7 +2002,7 @@
       "youtube_url": "https://youtube.com/shorts/QBD8q7BJ4ok",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7717318412174707990",
       "youtube_views": 15,
-      "tiktok_views": 11,
+      "tiktok_views": 12,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-09"
@@ -2038,7 +2038,7 @@
       "youtube_url": "https://youtube.com/shorts/pl7gN5T-s10",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7717372129297288470",
       "youtube_views": 1,
-      "tiktok_views": 132,
+      "tiktok_views": 134,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-09"
@@ -2146,7 +2146,7 @@
       "youtube_url": "https://youtube.com/shorts/VLtYjw1Cb-A",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7716580674018233622",
       "youtube_views": 2,
-      "tiktok_views": 1087,
+      "tiktok_views": 1092,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-07"
@@ -2290,7 +2290,7 @@
       "youtube_url": "https://youtube.com/shorts/zMljgEAovtg",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7716111368612547862",
       "youtube_views": 1,
-      "tiktok_views": 22,
+      "tiktok_views": 23,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-12-05"
@@ -2626,7 +2626,7 @@
       "youtube_url": "https://youtube.com/shorts/zVlg8o_CcGY",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7712818840593255702",
       "youtube_views": 0,
-      "tiktok_views": 778,
+      "tiktok_views": 779,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-11-27"
@@ -2637,7 +2637,7 @@
       "campaign": "yourrage-pool",
       "youtube_url": "https://youtube.com/shorts/v5ZNQJRuRF0",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7712820032186649878",
-      "youtube_views": 1,
+      "youtube_views": 2,
       "tiktok_views": 275,
       "yt_submitted": true,
       "tt_submitted": true,
@@ -2686,7 +2686,7 @@
       "youtube_url": "https://youtube.com/shorts/KXRceYogtyA",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7712868549571726614",
       "youtube_views": 9,
-      "tiktok_views": 37,
+      "tiktok_views": 38,
       "yt_submitted": false,
       "tt_submitted": false,
       "posted_date": "2026-11-27"
@@ -2914,7 +2914,7 @@
       "youtube_url": "https://youtube.com/shorts/NwfR1AOv9oY",
       "tiktok_url": "https://www.tiktok.com/@gta6clipchaos/video/7710233885702982934",
       "youtube_views": 68,
-      "tiktok_views": 47,
+      "tiktok_views": 48,
       "yt_submitted": true,
       "tt_submitted": true,
       "posted_date": "2026-11-20"
